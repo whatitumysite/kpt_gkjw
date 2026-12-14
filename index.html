@@ -1,263 +1,1131 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Perayaan 95 Tahun GKJW — 11 Desember 1931–2026">
-<meta name="theme-color" content="#5b1725">
-<title>95 Tahun GKJW | 1931–2026</title>
+<meta name="theme-color" content="#741b2b">
+<meta name="description" content="Natal 2026 dan Tahun Baru 2027 GKJW">
+<title>Natal & Tahun Baru | GKJW</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
 <style>
 :root{
-  --wine:#512477;--wine-dark:#29113f;--wine-light:#75449b;
-  --gold:#c99a3b;--gold-light:#f0d58a;--cream:#fff9ef;
-  --paper:#f4ead8;--ink:#34252a;--muted:#806d68;
-  --line:rgba(145,105,190,.32);--shadow:0 18px 48px rgba(41,17,63,.13);
-  --serif:'Playfair Display',Georgia,serif;--body:'Lora',Georgia,serif;--ui:'Inter',Arial,sans-serif;
+  --red:#8e2435;
+  --red-dark:#501321;
+  --red-light:#b84050;
+  --gold:#c99a3b;
+  --gold-light:#f2d99b;
+  --cream:#fffaf3;
+  --ink:#382b2b;
+  --muted:#806d68;
+  --line:rgba(142,36,53,.18);
+  --shadow:0 18px 48px rgba(80,19,33,.11);
+  --serif:'Playfair Display',Georgia,serif;
+  --body:'Lora',Georgia,serif;
+  --ui:'Inter',Arial,sans-serif;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;z-index:-2;background:
-radial-gradient(circle at 12% 15%,rgba(145,105,190,.12),transparent 28%),
-radial-gradient(circle at 90% 80%,rgba(81,36,119,.09),transparent 30%),
-linear-gradient(145deg,#fbf7ff,#eee4f7)}
-.pattern{position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.055;background-image:
-radial-gradient(circle at center,transparent 0 17px,var(--wine) 18px 19px,transparent 20px),
-linear-gradient(45deg,transparent 46%,var(--gold) 48% 50%,transparent 52%);
-background-size:58px 58px,58px 58px}
-.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
-.hero{position:relative;text-align:center;padding:42px 18px 30px;overflow:hidden}
-.hero:before,.hero:after{content:"✦";position:absolute;color:var(--gold);opacity:.3;font-size:100px;top:52px}
-.hero:before{left:max(3%,calc((100% - 1000px)/2))}
-.hero:after{right:max(3%,calc((100% - 1000px)/2))}
-.logo{width:78px;height:78px;object-fit:contain;background:white;border:2px solid var(--gold);border-radius:50%;padding:7px;box-shadow:0 5px 20px #5b172522;margin-bottom:15px}
-.eyebrow{font:700 .72rem var(--ui);letter-spacing:4px;text-transform:uppercase;color:var(--wine-light)}
-.hero h1{font:800 clamp(2rem,6vw,4.2rem)/1.08 var(--serif);color:var(--wine);margin:9px 0 6px}
-.hero h1 span{color:var(--gold)}
-.years{font:600 clamp(.9rem,2vw,1.15rem) var(--ui);letter-spacing:3px;color:#76509a}
-.rule{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto}
-.rule:before,.rule:after{content:"";height:1px;width:78px;background:linear-gradient(90deg,transparent,var(--gold))}
-.rule:after{transform:rotate(180deg)}
-.rule i{color:var(--gold);font-size:.8rem}
-.tagline{font-style:italic;color:#695477;font-size:1rem}
-.count-section{padding:12px 0 34px}
-.count-card{position:relative;overflow:hidden;text-align:center;padding:30px 22px 28px;border-radius:24px;color:#fff8eb;background:
-radial-gradient(circle at 50% 0%,#8b62b5 0,transparent 52%),linear-gradient(135deg,var(--wine),var(--wine-dark));
-box-shadow:0 20px 55px rgba(41,17,63,.24);border:1px solid rgba(220,194,245,.45)}
-.count-card:before{content:"";position:absolute;inset:10px;border:1px solid rgba(220,194,245,.28);border-radius:17px;pointer-events:none}
-.count-kicker{font:700 .72rem var(--ui);letter-spacing:3px;text-transform:uppercase;color:var(--gold-light)}
-.count-title{font:700 clamp(1.45rem,4vw,2.2rem) var(--serif);margin:8px 0 4px}
-.count-sub{font-size:.9rem;color:#eee3f8}
-.timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:660px;margin:24px auto 15px}
-.time-box{padding:16px 8px 12px;border:1px solid rgba(240,213,138,.35);border-radius:14px;background:rgba(255,255,255,.075);backdrop-filter:blur(5px)}
-.time-number{display:block;font:800 clamp(1.8rem,5vw,3rem)/1 var(--ui);color:var(--gold-light);font-variant-numeric:tabular-nums}
-.time-label{display:block;font:600 .68rem var(--ui);letter-spacing:1.5px;text-transform:uppercase;color:#f1e8fb;margin-top:9px}
-.count-note{font-size:.82rem;color:#e3d5f2}
-.celebrate{display:none;font:700 clamp(1.5rem,4vw,2.3rem) var(--serif);color:var(--gold-light);margin:20px 0}
-.verse{max-width:760px;margin:0 auto 34px;padding:24px 28px;text-align:center;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.72);box-shadow:var(--shadow)}
-.verse p{font-style:italic;color:#584365;font-size:.98rem}
-.verse strong{display:block;margin-top:10px;font:700 .78rem var(--ui);letter-spacing:1px;color:#8055a6}
-.section-title{text-align:center;font:700 .75rem var(--ui);letter-spacing:3px;text-transform:uppercase;color:#76509a;margin-bottom:20px}
-.menu-section{padding:0 0 52px}
-.menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;max-width:850px;margin:auto}
-.menu-link{height:100%;min-height:135px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px 14px;text-align:center;text-decoration:none;color:var(--wine);border:1px solid var(--line);border-radius:17px;background:rgba(255,255,255,.72);box-shadow:0 5px 18px rgba(41,17,63,.07);transition:.25s}
-.menu-link:hover,.menu-link:focus-visible{transform:translateY(-5px);border-color:var(--gold);box-shadow:var(--shadow);background:#fff}
-.menu-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#eee3f7;color:#70449a;font-size:1.45rem}
-.menu-label{font:600 .82rem/1.35 var(--ui)}
-.footer{text-align:center;padding:25px 15px 32px;background:rgba(81,36,119,.045);border-top:1px solid var(--line);color:#74627d}
-.footer-mark{color:var(--gold);margin-bottom:9px}
-.footer p{font:500 .72rem/1.8 var(--ui);letter-spacing:.4px}
-.footer strong{color:var(--wine)}
-@media(max-width:650px){
- .hero{padding-top:32px}.hero:before,.hero:after{font-size:55px;top:45px}
- .logo{width:68px;height:68px}.timer{gap:7px}.time-box{padding:14px 4px 11px}
- .time-label{font-size:.58rem;letter-spacing:.7px}
- .menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
- .menu-link{min-height:120px;padding:17px 9px}.verse{padding:20px}
-}
-@media(max-width:360px){.timer{gap:5px}.time-number{font-size:1.55rem}.time-label{font-size:.52rem}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 
-/* Cinematic anniversary preloader */
+*{box-sizing:border-box;margin:0;padding:0}
+
+html{scroll-behavior:smooth}
+
+body{
+  font-family:var(--body);
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.65;
+  overflow-x:hidden;
+}
+
+body:before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  background:
+    radial-gradient(circle at 10% 10%,rgba(142,36,53,.07),transparent 30%),
+    radial-gradient(circle at 90% 85%,rgba(201,154,59,.09),transparent 30%),
+    linear-gradient(145deg,#fffaf3,#f8efeb);
+}
+
+.pattern{
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  opacity:.035;
+  background-image:radial-gradient(circle,var(--red) 1px,transparent 1px);
+  background-size:28px 28px;
+}
+
+.wrap{
+  width:min(1100px,calc(100% - 36px));
+  margin:auto;
+}
+
+/* INTRO */
+
 #intro-screen{
-  position:fixed;inset:0;z-index:9999;display:grid;place-items:center;
-  overflow:hidden;color:#fff;background:
-    radial-gradient(ellipse at 50% 42%,rgba(139,92,190,.32),transparent 42%),
-    radial-gradient(ellipse at 50% 100%,rgba(87,42,133,.28),transparent 55%),
-    linear-gradient(145deg,#10091d 0%,#211034 52%,#10091d 100%);
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  display:grid;
+  place-items:center;
+  overflow:hidden;
+  color:white;
+  background:
+    radial-gradient(ellipse at 50% 40%,rgba(201,154,59,.18),transparent 45%),
+    linear-gradient(145deg,#350d18,#781d30 55%,#350d18);
   transition:opacity 1s ease,visibility 1s ease;
 }
-#intro-screen:before,#intro-screen:after{
-  content:"";position:absolute;width:min(78vw,620px);aspect-ratio:1;border:1px solid rgba(210,177,255,.16);
-  border-radius:50%;animation:orbit 18s linear infinite;
-}
-#intro-screen:after{width:min(62vw,490px);border-color:rgba(219,190,255,.12);animation-direction:reverse;animation-duration:24s}
-.intro-glow{position:absolute;width:260px;height:260px;border-radius:50%;background:#9b5de5;filter:blur(100px);opacity:.23}
-.intro-content{position:relative;z-index:1;text-align:center;padding:24px}
-.intro-overline{font:600 .68rem var(--ui);letter-spacing:6px;text-transform:uppercase;color:#d9c1f5;opacity:.9}
-.intro-number{
-  position:relative;margin:8px 0 2px;font:800 clamp(8rem,29vw,17rem)/.9 var(--serif);
-  letter-spacing:-.09em;padding-right:.09em;
-  color:#c99aff;
-  background:linear-gradient(180deg,#fff7ff 0%,#d9b7ff 28%,#a56be2 62%,#63349c 100%);
-  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
-  filter:drop-shadow(0 0 18px rgba(180,119,255,.5)) drop-shadow(0 0 54px rgba(144,83,210,.32));
-  animation:numberReveal 1.8s cubic-bezier(.16,1,.3,1) both;
-}
-.intro-number:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.65) 48%,transparent 60%);transform:translateX(-120%);animation:shine 2.5s 1s ease-in-out infinite}
-.intro-title{font:700 clamp(1rem,3.4vw,1.45rem) var(--serif);letter-spacing:5px;color:#fff;margin-top:16px}
-.intro-years{font:500 .72rem var(--ui);letter-spacing:5px;color:#c6a7e8;margin-top:12px}
-.intro-divider{width:105px;height:1px;margin:22px auto;background:linear-gradient(90deg,transparent,#d7b4ff,transparent)}
-.intro-caption{font:italic .9rem var(--body);color:#d8c7e9;opacity:.88}
-.intro-loader{width:120px;height:2px;margin:30px auto 0;background:rgba(255,255,255,.14);overflow:hidden}
-.intro-loader span{display:block;width:38%;height:100%;background:linear-gradient(90deg,#9d63d2,#f0d58a);animation:loading 1.7s ease-in-out infinite}
-#intro-screen.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
-@keyframes orbit{to{transform:rotate(360deg)}}
-@keyframes numberReveal{from{opacity:0;transform:translateY(28px) scale(.88);filter:blur(12px)}to{opacity:1;transform:translateY(0) scale(1);filter:drop-shadow(0 0 18px rgba(180,119,255,.5)) drop-shadow(0 0 54px rgba(144,83,210,.32))}}
-@keyframes shine{to{transform:translateX(120%)}}
-@keyframes loading{0%{transform:translateX(-120%)}100%{transform:translateX(360%)}}
-@media(prefers-reduced-motion:reduce){#intro-screen:before,#intro-screen:after,.intro-number,.intro-number:after,.intro-loader span{animation:none!important}}
 
+#intro-screen:before,
+#intro-screen:after{
+  content:"";
+  position:absolute;
+  width:min(78vw,620px);
+  aspect-ratio:1;
+  border:1px solid rgba(242,217,155,.2);
+  border-radius:50%;
+  animation:orbit 25s linear infinite;
+}
+
+#intro-screen:after{
+  width:min(60vw,470px);
+  animation-direction:reverse;
+}
+
+.intro-content{
+  position:relative;
+  z-index:1;
+  text-align:center;
+  padding:24px;
+}
+
+.intro-icon{
+  font-size:2.5rem;
+  color:var(--gold-light);
+  margin-bottom:20px;
+  animation:twinkle 2s infinite alternate;
+}
+
+.intro-overline{
+  font:600 .68rem var(--ui);
+  letter-spacing:5px;
+  text-transform:uppercase;
+  color:#f0d9c9;
+}
+
+.intro-title{
+  font:800 clamp(3rem,11vw,6.5rem)/1.05 var(--serif);
+  color:#f6dfa9;
+  margin:15px 0;
+  animation:reveal 1.6s ease both;
+  text-shadow:0 0 35px rgba(242,217,155,.25);
+}
+
+.intro-subtitle{
+  font:600 .85rem var(--ui);
+  letter-spacing:4px;
+  color:white;
+}
+
+.intro-years{
+  font:500 .8rem var(--ui);
+  letter-spacing:4px;
+  color:#f0d9b1;
+  margin-top:17px;
+}
+
+.intro-divider{
+  width:100px;
+  height:1px;
+  margin:24px auto;
+  background:linear-gradient(90deg,transparent,var(--gold-light),transparent);
+}
+
+.intro-caption{
+  font:italic .95rem var(--body);
+  color:#f0dfe0;
+}
+
+#intro-screen.is-hidden{
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+}
+
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes twinkle{to{opacity:.5;transform:scale(.9)}}
+@keyframes reveal{
+  from{opacity:0;transform:translateY(25px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* SALJU */
+
+.snow{
+  position:fixed;
+  top:-20px;
+  z-index:5;
+  pointer-events:none;
+  color:#fff;
+  opacity:.7;
+  animation:fall linear infinite;
+}
+
+@keyframes fall{
+  to{transform:translateY(110vh) rotate(360deg)}
+}
+
+/* HERO */
+
+.hero{
+  position:relative;
+  text-align:center;
+  padding:45px 18px 34px;
+  overflow:hidden;
+}
+
+.hero:before,.hero:after{
+  content:"✦";
+  position:absolute;
+  color:var(--gold);
+  opacity:.4;
+  font-size:85px;
+  top:50px;
+}
+
+.hero:before{left:max(3%,calc((100% - 1000px)/2))}
+.hero:after{right:max(3%,calc((100% - 1000px)/2))}
+
+.logo{
+  width:78px;
+  height:78px;
+  object-fit:contain;
+  background:white;
+  border:2px solid var(--gold);
+  border-radius:50%;
+  padding:7px;
+  margin-bottom:16px;
+  box-shadow:0 5px 20px #50132122;
+}
+
+.eyebrow{
+  font:700 .72rem var(--ui);
+  letter-spacing:4px;
+  text-transform:uppercase;
+  color:var(--red);
+}
+
+.hero h1{
+  font:800 clamp(2.2rem,6vw,4.5rem)/1.1 var(--serif);
+  color:var(--red-dark);
+  margin:12px 0 8px;
+}
+
+.hero h1 span{color:var(--gold)}
+
+.event-labels{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:10px;
+  margin:17px 0;
+}
+
+.event-label{
+  padding:8px 17px;
+  border-radius:30px;
+  font:600 .76rem var(--ui);
+  letter-spacing:.5px;
+}
+
+.event-label.christmas{
+  color:white;
+  background:var(--red);
+}
+
+.event-label.newyear{
+  color:var(--red-dark);
+  background:#f2dfb8;
+}
+
+.rule{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:19px auto;
+  gap:12px;
+}
+
+.rule:before,.rule:after{
+  content:"";
+  height:1px;
+  width:75px;
+  background:linear-gradient(90deg,transparent,var(--gold));
+}
+
+.rule:after{transform:rotate(180deg)}
+.rule i{color:var(--gold)}
+
+.tagline{
+  font-style:italic;
+  color:#79615b;
+  font-size:.98rem;
+}
+
+/* GREETING */
+
+.greeting-section{
+  padding:10px 0 35px;
+}
+
+.greeting-card{
+  position:relative;
+  overflow:hidden;
+  padding:35px 25px;
+  text-align:center;
+  color:white;
+  border-radius:24px;
+  background:
+    radial-gradient(circle at 50% 0%,#a73d4d,transparent 60%),
+    linear-gradient(135deg,#8e2435,#501321);
+  box-shadow:0 20px 50px rgba(80,19,33,.2);
+  border:1px solid rgba(201,154,59,.45);
+}
+
+.greeting-card:before{
+  content:"";
+  position:absolute;
+  inset:10px;
+  border:1px solid rgba(242,217,155,.3);
+  border-radius:17px;
+  pointer-events:none;
+}
+
+.greeting-icon{
+  font-size:2rem;
+  color:var(--gold-light);
+  margin-bottom:12px;
+}
+
+.greeting-card h2{
+  font:700 clamp(1.6rem,5vw,2.5rem) var(--serif);
+  margin-bottom:10px;
+}
+
+.greeting-card p{
+  max-width:650px;
+  margin:auto;
+  font-size:.93rem;
+  color:#f7e9e6;
+}
+
+.greeting-year{
+  display:block;
+  font:700 .75rem var(--ui);
+  letter-spacing:3px;
+  color:var(--gold-light);
+  margin-top:17px;
+}
+
+/* VERSE */
+
+.verse{
+  max-width:780px;
+  margin:0 auto 38px;
+  padding:28px;
+  text-align:center;
+  border:1px solid var(--line);
+  border-radius:19px;
+  background:rgba(255,255,255,.8);
+  box-shadow:var(--shadow);
+}
+
+.verse-icon{
+  color:var(--red);
+  font-size:1.35rem;
+  margin-bottom:13px;
+}
+
+.verse p{
+  font:italic 1.02rem/1.8 var(--body);
+  color:#584345;
+}
+
+.verse strong{
+  display:block;
+  margin-top:15px;
+  font:700 .78rem var(--ui);
+  letter-spacing:1.5px;
+  color:var(--red);
+}
+
+/* PERSONAL MESSAGE */
+
+.personal-section{
+  padding:0 0 48px;
+}
+
+.section-title{
+  text-align:center;
+  font:700 .75rem var(--ui);
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--red);
+  margin-bottom:10px;
+}
+
+.section-subtitle{
+  text-align:center;
+  color:var(--muted);
+  font-size:.88rem;
+  margin-bottom:22px;
+}
+
+.personal-card{
+  max-width:720px;
+  margin:auto;
+  padding:27px;
+  border:1px solid var(--line);
+  border-radius:20px;
+  background:rgba(255,255,255,.85);
+  box-shadow:var(--shadow);
+}
+
+.personal-heading{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:17px;
+}
+
+.personal-heading-icon{
+  width:44px;
+  height:44px;
+  display:grid;
+  place-items:center;
+  border-radius:13px;
+  background:#f8e9e9;
+  color:var(--red);
+  font-size:1.2rem;
+}
+
+.personal-heading h3{
+  font:700 1.12rem var(--serif);
+  color:var(--red-dark);
+}
+
+.personal-heading small{
+  display:block;
+  font:400 .72rem var(--ui);
+  color:var(--muted);
+  margin-top:3px;
+}
+
+.personal-card label{
+  display:block;
+  font:600 .78rem var(--ui);
+  color:#594548;
+  margin:15px 0 7px;
+}
+
+.personal-card input,
+.personal-card textarea{
+  width:100%;
+  padding:13px 14px;
+  border:1px solid #ead9d8;
+  border-radius:11px;
+  background:#fffdfb;
+  color:var(--ink);
+  font:400 .88rem var(--body);
+  outline:none;
+  transition:.2s;
+}
+
+.personal-card input:focus,
+.personal-card textarea:focus{
+  border-color:var(--red-light);
+  box-shadow:0 0 0 3px rgba(142,36,53,.08);
+}
+
+.personal-card textarea{
+  min-height:125px;
+  resize:vertical;
+}
+
+.save-button{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  width:100%;
+  margin-top:16px;
+  padding:13px 20px;
+  border:0;
+  border-radius:11px;
+  background:var(--red);
+  color:white;
+  font:600 .82rem var(--ui);
+  cursor:pointer;
+  transition:.2s;
+}
+
+.save-button:hover{
+  background:var(--red-dark);
+  transform:translateY(-2px);
+}
+
+.local-note{
+  margin-top:13px;
+  font:400 .7rem/1.7 var(--ui);
+  color:#887b75;
+  text-align:center;
+}
+
+.saved-message{
+  display:none;
+  margin-top:19px;
+  padding:18px;
+  border-radius:13px;
+  background:#fbf3ec;
+  border:1px solid #ead9c8;
+}
+
+.saved-message h4{
+  font:700 .9rem var(--serif);
+  color:var(--red);
+  margin-bottom:9px;
+}
+
+.saved-message p{
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  font-size:.88rem;
+  color:#574643;
+}
+
+.saved-name{
+  font:600 .75rem var(--ui);
+  color:#92734a;
+  margin-top:12px;
+}
+
+.saved-actions{
+  display:flex;
+  gap:9px;
+  margin-top:14px;
+}
+
+.saved-actions button{
+  flex:1;
+  padding:10px;
+  border-radius:9px;
+  border:1px solid var(--line);
+  background:white;
+  color:var(--red);
+  font:600 .72rem var(--ui);
+  cursor:pointer;
+}
+
+.saved-actions button:hover{
+  background:#f9eeee;
+}
+
+.status{
+  min-height:20px;
+  margin-top:9px;
+  text-align:center;
+  font:600 .73rem var(--ui);
+  color:var(--red);
+}
+
+/* MENU */
+
+.menu-section{
+  padding:0 0 55px;
+}
+
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:15px;
+  max-width:850px;
+  margin:auto;
+}
+
+.menu-link{
+  min-height:140px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:13px;
+  padding:20px 14px;
+  text-align:center;
+  text-decoration:none;
+  color:var(--red-dark);
+  border:1px solid var(--line);
+  border-radius:17px;
+  background:rgba(255,255,255,.8);
+  box-shadow:0 5px 18px rgba(80,19,33,.06);
+  transition:.25s;
+}
+
+.menu-link:hover,
+.menu-link:focus-visible{
+  transform:translateY(-5px);
+  border-color:var(--gold);
+  box-shadow:var(--shadow);
+  background:white;
+}
+
+.menu-icon{
+  width:49px;
+  height:49px;
+  display:grid;
+  place-items:center;
+  border-radius:15px;
+  background:#f8e9e9;
+  color:var(--red);
+  font-size:1.4rem;
+}
+
+.menu-link:nth-child(3n+2) .menu-icon{
+  background:#f6eddf;
+  color:#9a7335;
+}
+
+.menu-label{
+  font:600 .82rem/1.4 var(--ui);
+}
+
+/* FOOTER */
+
+.footer{
+  text-align:center;
+  padding:30px 15px 35px;
+  background:rgba(142,36,53,.045);
+  border-top:1px solid var(--line);
+  color:#74635e;
+}
+
+.footer-mark{
+  color:var(--gold);
+  font-size:1.3rem;
+  margin-bottom:10px;
+}
+
+.footer p{
+  font:500 .72rem/1.9 var(--ui);
+}
+
+.footer strong{color:var(--red-dark)}
+
+@media(max-width:650px){
+  .hero{padding-top:33px}
+  .hero:before,.hero:after{font-size:50px;top:40px}
+  .logo{width:68px;height:68px}
+  .menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .menu-link{min-height:125px;padding:17px 9px}
+  .verse{padding:21px}
+  .personal-card{padding:20px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{
+    scroll-behavior:auto!important;
+    transition:none!important;
+    animation:none!important;
+  }
+}
 </style>
 </head>
+
 <body>
-<div id="intro-screen" role="status" aria-label="Memuat perayaan 95 tahun GKJW">
-  <div class="intro-glow"></div>
+
+<!-- INTRO -->
+<div id="intro-screen">
   <div class="intro-content">
+    <div class="intro-icon">
+      <i class="fa-solid fa-star"></i>
+    </div>
     <div class="intro-overline">Greja Kristen Jawi Wetan</div>
-    <div class="intro-number">95</div>
-    <div class="intro-title">TAHUN GKJW</div>
-    <div class="intro-years">1931 &nbsp;—&nbsp; 2026</div>
+    <div class="intro-title">Merry<br>Christmas</div>
+    <div class="intro-subtitle">HAPPY NEW YEAR</div>
+    <div class="intro-years">NATAL 2026 · TAHUN BARU 2027</div>
     <div class="intro-divider"></div>
-    <div class="intro-caption">95 Tahun Penyertaan Tuhan</div>
-    <div class="intro-loader"><span></span></div>
+    <div class="intro-caption">Kasih Kristus Membawa Pengharapan</div>
   </div>
 </div>
+
 <div class="pattern" aria-hidden="true"></div>
 
+<!-- HERO -->
 <header class="hero">
   <div class="wrap">
-    <img class="logo" src="https://whatitumysite.github.io/kpt_gkjw/Logo%20GKJW.png" alt="Logo GKJW"
-         onerror="this.style.display='none'">
-    <div class="eyebrow">Perayaan Hari Ulang Tahun</div>
-    <h1><span>95</span> Tahun GKJW</h1>
-    <div class="years">1931 — 2026</div>
-    <div class="rule"><i class="fa-solid fa-cross"></i></div>
-    <p class="tagline">Bersyukur atas penyertaan Tuhan, melangkah dalam pengharapan.</p>
+
+    <img class="logo"
+      src="https://whatitumysite.github.io/kpt_gkjw/Logo%20GKJW.png"
+      alt="Logo GKJW"
+      onerror="this.style.display='none'">
+
+    <div class="eyebrow">Sukacita Perayaan</div>
+
+    <h1>
+      <span>Natal 2026</span><br>
+      & Tahun Baru 2027
+    </h1>
+
+    <div class="event-labels">
+      <span class="event-label christmas">
+        <i class="fa-solid fa-star"></i> Natal 25 Desember 2026
+      </span>
+      <span class="event-label newyear">
+        <i class="fa-solid fa-champagne-glasses"></i> Tahun Baru 1 Januari 2027
+      </span>
+    </div>
+
+    <div class="rule">
+      <i class="fa-solid fa-cross"></i>
+    </div>
+
+    <p class="tagline">
+      Merayakan kasih-Nya, menyambut hari esok dengan pengharapan.
+    </p>
+
   </div>
 </header>
 
 <main class="wrap">
-  <section class="count-section" aria-label="Hitung mundur HUT GKJW">
-    <div class="count-card">
-      <div class="count-kicker">Menuju 11 Desember</div>
-      <h2 class="count-title" id="count-heading">Hitung Mundur HUT GKJW ke-95</h2>
-      <p class="count-sub" id="count-date">11 Desember 2026 · Hari Ulang Tahun GKJW</p>
-      <div class="timer" id="timer">
-        <div class="time-box"><span class="time-number" id="days">00</span><span class="time-label">Hari</span></div>
-        <div class="time-box"><span class="time-number" id="hours">00</span><span class="time-label">Jam</span></div>
-        <div class="time-box"><span class="time-number" id="minutes">00</span><span class="time-label">Menit</span></div>
-        <div class="time-box"><span class="time-number" id="seconds">00</span><span class="time-label">Detik</span></div>
+
+  <!-- GREETING -->
+  <section class="greeting-section">
+    <div class="greeting-card">
+
+      <div class="greeting-icon">
+        <i class="fa-solid fa-holly-berry"></i>
       </div>
-      <div class="celebrate" id="celebrate">Selamat Hari Ulang Tahun ke-95 GKJW! ✨</div>
-      <p class="count-note" id="count-note">Mari menyambut 95 tahun perjalanan pelayanan GKJW.</p>
+
+      <h2>Selamat Natal & Tahun Baru!</h2>
+
+      <p>
+        Kiranya sukacita kelahiran Kristus memenuhi hati kita,
+        membawa damai dalam keluarga, mempererat persaudaraan,
+        dan memberikan kekuatan untuk menjalani setiap langkah
+        kehidupan di tahun yang baru.
+      </p>
+
+      <span class="greeting-year">
+        NATAL 2026 · TAHUN BARU 2027
+      </span>
+
     </div>
   </section>
 
-  <section class="verse" aria-label="Ayat perayaan">
-    <p>“Sampai masa tuamu Aku tetap Dia dan sampai masa putih rambutmu Aku menggendong kamu. Aku telah melakukannya dan mau menanggung kamu terus.”</p>
-    <strong>YESAYA 46:4</strong>
+  <!-- VERSE -->
+  <section class="verse">
+
+    <div class="verse-icon">
+      <i class="fa-solid fa-book-bible"></i>
+    </div>
+
+    <p>
+      “Sebab seorang anak telah lahir untuk kita,
+      seorang putera telah diberikan untuk kita;
+      lambang pemerintahan ada di atas bahunya,
+      dan namanya disebutkan orang:
+      Penasihat Ajaib, Allah yang Perkasa,
+      Bapa yang Kekal, Raja Damai.”
+    </p>
+
+    <strong>YESAYA 9:5</strong>
+
   </section>
 
-  <section class="menu-section">
-    <h2 class="section-title">Menu Pelayanan & Informasi</h2>
-    <nav class="menu-grid" id="menu-grid" aria-label="Menu utama"></nav>
+  <!-- PERSONAL MESSAGE -->
+  <section class="personal-section">
+
+    <h2 class="section-title">Sepucuk Pesan untuk Diriku</h2>
+
+    <p class="section-subtitle">
+      Tuliskan harapan, doa, dan pesan untuk dirimu sendiri
+      dalam menjalani tahun 2027.
+    </p>
+
+    <div class="personal-card">
+
+      <div class="personal-heading">
+        <div class="personal-heading-icon">
+          <i class="fa-solid fa-envelope-open-text"></i>
+        </div>
+
+        <div>
+          <h3>Dear Me, 2027</h3>
+          <small>Sebuah catatan kecil untuk masa depan.</small>
+        </div>
+      </div>
+
+      <form id="message-form">
+
+        <label for="personal-name">Nama Anda</label>
+        <input
+          type="text"
+          id="personal-name"
+          maxlength="60"
+          placeholder="Tuliskan nama Anda..."
+          required
+        >
+
+        <label for="personal-message">
+          Pesan dan harapan untuk diri anda di tahun 2027
+        </label>
+
+        <textarea
+          id="personal-message"
+          maxlength="1500"
+          placeholder="Apa yang ingin kamu sampaikan kepada diri anda sendiri? Tuliskan harapan, doa, impian, atau hal-hal yang ingin anda perjuangkan..."
+          required
+        ></textarea>
+
+        <button class="save-button" type="submit">
+          <i class="fa-solid fa-floppy-disk"></i>
+          Simpan Pesan Pribadi
+        </button>
+
+      </form>
+
+      <div class="status" id="status"></div>
+
+      <div class="saved-message" id="saved-message">
+
+        <h4>
+          <i class="fa-solid fa-heart"></i>
+          Pesanmu untuk Tahun 2027
+        </h4>
+
+        <p id="saved-text"></p>
+
+        <div class="saved-name" id="saved-author"></div>
+
+        <div class="saved-actions">
+
+          <button type="button" id="edit-button">
+            <i class="fa-solid fa-pen"></i> Edit Pesan
+          </button>
+
+          <button type="button" id="delete-button">
+            <i class="fa-solid fa-trash"></i> Hapus
+          </button>
+
+        </div>
+
+      </div>
+
+      <p class="local-note">
+        <i class="fa-solid fa-lock"></i>
+        Pesan bersifat pribadi dan hanya anda dan Tuhan yang tau.
+      </p>
+
+    </div>
   </section>
+
+  <!-- MENU -->
+  <section class="menu-section">
+
+    <h2 class="section-title">Menu Pelayanan & Informasi GKJW</h2>
+
+    <nav class="menu-grid" id="menu-grid"
+      aria-label="Menu utama"></nav>
+
+  </section>
+
 </main>
 
+<!-- FOOTER -->
 <footer class="footer">
-  <div class="footer-mark"><i class="fa-solid fa-cross"></i></div>
-  <p>© <span id="footer-year"></span> <strong>GKJW — Greja Kristen Jawi Wetan</strong><br>
-  Merayakan 95 Tahun Penyertaan Tuhan · 11 Desember 1931–2026<br>
-  Dari GKJW Kota Probolinggo untuk GKJW di seluruh wilayah pelayanan.</p>
+
+  <div class="footer-mark">
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+  <p>
+    © <span id="footer-year"></span>
+    <strong>GKJW — Greja Kristen Jawi Wetan</strong><br>
+    Selamat Natal 2026 dan Tahun Baru 2027<br>
+    Dari GKJW Kota Probolinggo untuk GKJW di seluruh wilayah pelayanan.
+  </p>
+
 </footer>
 
 <script>
+
+/* MENU */
+
 const menuData = [
-  {judul:"Mini AI GKJW", icon:"fa-solid fa-computer", link:"https://whatitumysite.github.io/kpt_gkjw/chatbot.html"},
-  {judul:"Liturgi", icon:"fa-solid fa-book-bible", link:"https://drive.google.com/drive/folders/1d5Qyvl6DOx1p_0XUVbOEQeu3bSRlsTyF"},
-  {judul:"Rancangan Khotbah", icon:"fa-solid fa-feather-pointed", link:"kptgkjwprob/khotbah.html"},
-  {judul:"Pancaran Air Hidup", icon:"fa-solid fa-newspaper", link:"kptgkjwprob/pah.html"},
-  {judul:"Salaman", icon:"fa-solid fa-hands-praying", link:"kptgkjwprob/salaman.html"},
-  {judul:"Organis dan Songleader", icon:"fa-solid fa-calendar-days", link:"https://drive.google.com/drive/folders/1d5Qyvl6DOx1p_0XUVbOEQeu3bSRlsTyF"}
+  {
+    judul:"Mini AI GKJW",
+    icon:"fa-solid fa-computer",
+    link:"https://whatitumysite.github.io/kpt_gkjw/chatbot.html"
+  },
+  {
+    judul:"Liturgi",
+    icon:"fa-solid fa-book-bible",
+    link:"https://drive.google.com/drive/folders/1d5Qyvl6DOx1p_0XUVbOEQeu3bSRlsTyF"
+  },
+  {
+    judul:"Rancangan Khotbah",
+    icon:"fa-solid fa-feather-pointed",
+    link:"kptgkjwprob/khotbah.html"
+  },
+  {
+    judul:"Pancaran Air Hidup",
+    icon:"fa-solid fa-newspaper",
+    link:"kptgkjwprob/pah.html"
+  },
+  {
+    judul:"Salaman",
+    icon:"fa-solid fa-hands-praying",
+    link:"kptgkjwprob/salaman.html"
+  },
+  {
+    judul:"Organis dan Songleader",
+    icon:"fa-solid fa-music",
+    link:"https://drive.google.com/drive/folders/1d5Qyvl6DOx1p_0XUVbOEQeu3bSRlsTyF"
+  }
 ];
 
 function renderMenu(){
+
   const grid=document.getElementById("menu-grid");
+
   menuData.forEach(item=>{
+
     const a=document.createElement("a");
-    a.className="menu-link"; a.href=item.link;
+    a.className="menu-link";
+    a.href=item.link;
+
     const icon=document.createElement("span");
     icon.className="menu-icon";
-    const i=document.createElement("i"); i.className=item.icon; i.setAttribute("aria-hidden","true");
+
+    const i=document.createElement("i");
+    i.className=item.icon;
+    i.setAttribute("aria-hidden","true");
+
     icon.appendChild(i);
-    const label=document.createElement("span"); label.className="menu-label"; label.textContent=item.judul;
-    a.append(icon,label); grid.appendChild(a);
+
+    const label=document.createElement("span");
+    label.className="menu-label";
+    label.textContent=item.judul;
+
+    a.append(icon,label);
+    grid.appendChild(a);
+
   });
+
 }
 
-// GKJW memperingati hari jadinya setiap 11 Desember.
-// Tahun dasar 1931 membuat perayaan 2026 menjadi HUT ke-95.
-function getNextAnniversary(now){
-  let year=now.getFullYear();
-  let target=new Date(year,11,11,0,0,0);
-  if(now>=target) target=new Date(year+1,11,11,0,0,0);
-  return target;
+/* PESAN PRIBADI - LOCAL STORAGE */
+
+const STORAGE_KEY="gkjw-natal-2026-personal-message";
+
+const form=document.getElementById("message-form");
+const nameInput=document.getElementById("personal-name");
+const messageInput=document.getElementById("personal-message");
+const savedBox=document.getElementById("saved-message");
+const statusBox=document.getElementById("status");
+
+function showSavedMessage(data){
+
+  document.getElementById("saved-text").textContent=data.message;
+
+  document.getElementById("saved-author").textContent=
+    "Untuk: "+data.name+" · Pesan untuk tahun 2027";
+
+  savedBox.style.display="block";
+  form.style.display="none";
+  statusBox.textContent="";
+
 }
-function updateCountdown(){
-  const now=new Date();
-  const target=getNextAnniversary(now);
-  const anniversary=target.getFullYear()-1931;
-  const diff=target-now;
-  document.getElementById("count-heading").textContent=`Hitung Mundur HUT GKJW ke-${anniversary}`;
-  document.getElementById("count-date").textContent=`11 Desember ${target.getFullYear()} · Hari Ulang Tahun GKJW`;
-  document.getElementById("count-note").textContent=`Menuju ${anniversary} tahun perjalanan pelayanan GKJW.`;
-  const timer=document.getElementById("timer");
-  const celebrate=document.getElementById("celebrate");
-  // Pada tanggal 11 Desember, tampilkan ucapan sepanjang hari.
-  const todayIsAnniversary=now.getMonth()===11 && now.getDate()===11;
-  if(todayIsAnniversary){
-    timer.style.display="none"; celebrate.style.display="block";
-    document.getElementById("count-heading").textContent=`Hari Ini HUT GKJW ke-${now.getFullYear()-1931}!`;
-    document.getElementById("count-date").textContent=`11 Desember ${now.getFullYear()}`;
-    document.getElementById("count-note").textContent="Syukur kepada Tuhan atas penyertaan-Nya bagi GKJW.";
-    return;
+
+function loadPersonalMessage(){
+
+  try{
+
+    const saved=localStorage.getItem(STORAGE_KEY);
+
+    if(!saved) return;
+
+    const data=JSON.parse(saved);
+
+    if(data && typeof data.name==="string" &&
+       typeof data.message==="string"){
+
+      showSavedMessage(data);
+
+    }
+
+  }catch(error){
+
+    statusBox.textContent=
+      "Pesan sebelumnya tidak dapat dibaca di perangkat ini.";
+
   }
-  timer.style.display="grid"; celebrate.style.display="none";
-  const total=Math.max(0,diff);
-  const days=Math.floor(total/86400000);
-  const hours=Math.floor((total%86400000)/3600000);
-  const minutes=Math.floor((total%3600000)/60000);
-  const seconds=Math.floor((total%60000)/1000);
-  document.getElementById("days").textContent=String(days).padStart(2,"0");
-  document.getElementById("hours").textContent=String(hours).padStart(2,"0");
-  document.getElementById("minutes").textContent=String(minutes).padStart(2,"0");
-  document.getElementById("seconds").textContent=String(seconds).padStart(2,"0");
+
 }
-renderMenu();
-// Tampilkan intro sinematik singkat, lalu buka dashboard.
-window.addEventListener("load",()=>{
-  const intro=document.getElementById("intro-screen");
-  setTimeout(()=>intro.classList.add("is-hidden"),2600);
-  setTimeout(()=>intro.remove(),3700);
+
+form.addEventListener("submit",function(e){
+
+  e.preventDefault();
+
+  const data={
+    name:nameInput.value.trim(),
+    message:messageInput.value.trim()
+  };
+
+  if(!data.name || !data.message){
+
+    statusBox.textContent="Silakan lengkapi nama dan pesanmu.";
+    return;
+
+  }
+
+  try{
+
+    localStorage.setItem(STORAGE_KEY,JSON.stringify(data));
+
+    showSavedMessage(data);
+
+    statusBox.textContent="Pesan berhasil disimpan di perangkat ini.";
+
+  }catch(error){
+
+    statusBox.textContent=
+      "Penyimpanan tidak tersedia. Periksa pengaturan browser.";
+
+  }
+
 });
-document.getElementById("footer-year").textContent=new Date().getFullYear();
-updateCountdown();
-setInterval(updateCountdown,1000);
+
+/* EDIT PESAN */
+
+document.getElementById("edit-button").addEventListener("click",function(){
+
+  try{
+
+    const saved=localStorage.getItem(STORAGE_KEY);
+
+    if(saved){
+
+      const data=JSON.parse(saved);
+
+      nameInput.value=data.name;
+      messageInput.value=data.message;
+
+    }
+
+    savedBox.style.display="none";
+    form.style.display="block";
+    statusBox.textContent="Silakan perbarui pesanmu.";
+
+    form.scrollIntoView({behavior:"smooth",block:"center"});
+
+  }catch(error){
+
+    statusBox.textContent="Pesan tidak dapat dibuka.";
+
+  }
+
+});
+
+/* HAPUS PESAN */
+
+document.getElementById("delete-button").addEventListener("click",function(){
+
+  if(!confirm("Yakin ingin menghapus pesan pribadimu?")) return;
+
+  try{
+
+    localStorage.removeItem(STORAGE_KEY);
+
+    savedBox.style.display="none";
+    form.style.display="block";
+
+    nameInput.value="";
+    messageInput.value="";
+
+    statusBox.textContent="Pesan pribadi telah dihapus dari browser ini.";
+
+  }catch(error){
+
+    statusBox.textContent="Pesan gagal dihapus.";
+
+  }
+
+});
+
+/* SALJU */
+
+function createSnow(){
+
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)
+    return;
+
+  const symbols=["❄","✧","❅","•"];
+
+  for(let i=0;i<18;i++){
+
+    const snow=document.createElement("div");
+
+    snow.className="snow";
+    snow.textContent=symbols[
+      Math.floor(Math.random()*symbols.length)
+    ];
+
+    snow.style.left=Math.random()*100+"vw";
+    snow.style.fontSize=(Math.random()*12+9)+"px";
+    snow.style.animationDuration=(Math.random()*12+10)+"s";
+    snow.style.animationDelay=(Math.random()*-20)+"s";
+
+    document.body.appendChild(snow);
+
+  }
+
+}
+
+/* INTRO */
+
+window.addEventListener("load",()=>{
+
+  const intro=document.getElementById("intro-screen");
+
+  setTimeout(()=>{
+    intro.classList.add("is-hidden");
+  },2600);
+
+  setTimeout(()=>{
+    intro.remove();
+  },3700);
+
+});
+
+/* INITIALIZATION */
+
+renderMenu();
+loadPersonalMessage();
+createSnow();
+
+document.getElementById("footer-year").textContent=
+  new Date().getFullYear();
+
 </script>
+
 </body>
 </html>
